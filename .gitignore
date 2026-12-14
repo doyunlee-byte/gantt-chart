@@ -1,1 +1,4 @@
 credentials.json
+
+# clasp 로 받아 둔 Apps Script — 구글 챗 웹훅 주소(key·token)가 박혀 있다
+naver-webhook/
