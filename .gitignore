@@ -2,3 +2,13 @@ credentials.json
 
 # clasp 로 받아 둔 Apps Script — 구글 챗 웹훅 주소(key·token)가 박혀 있다
 naver-webhook/
+
+# 하위 저장소 — 공개 저장소 안에 들어앉은 다른 작업 폴더.
+# pi-dashboard 는 비공개 저장소이고 운영 원장이 들어 있다. 여기서 git add 하면
+# 공개 저장소로 올라간다.
+pi-dashboard/
+pi-dashboard-ui/
+mcp-google-slides/
+
+# Claude Code 로컬 설정 — 로컬 경로와 명령이 그대로 들어 있다
+.claude/settings*.json
